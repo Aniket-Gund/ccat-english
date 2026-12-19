@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C-CAT English plan</title>
+<meta name="claude:search" content="A 23-day English study plan, 17 December to 8 January, for Section A of the C-DAC C-CAT exam. Each day has a lesson, new words, a mixed set on every topic, practice questions with explanations and a speaking or writing task. It also has seven full mocks, an endless vocabulary drill, a mistakes list and past paper answers. Red and white, like a grammar book; a study planner and quiz app.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d10);--ink:light-dark(#241013,#f8eaea);--red:light-dark(#a3122a,#8d1428);--pale:light-dark(#fdebea,#34171c);--blue:light-dark(#1c3fc4,#a9bcff);--line:light-dark(#e5c5c5,#5a2d34);--soft:light-dark(#6b4a4e,#d0adb1);--ok:light-dark(#0b6b3a,#7fdca8);--no:light-dark(#a3122a,#ff9c9c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0}h1{font-size:clamp(32px,5vw,46px)}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:22px;margin:36px 0 12px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--blue)}ul,ol{margin:0 0 14px;padding-left:22px}li{margin:5px 0;max-width:68ch}
+header,main,footer{padding:28px max(5vw,16px)}header{background:var(--red);color:#fff}header p{margin:10px 0 18px}.w{max-width:1100px;margin:auto}
+header b{font-weight:700}header label{font-size:15px}
+button,input,select{font:inherit;min-height:44px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px}
+button{cursor:pointer;font-weight:600}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.main{background:var(--red);color:#fff;border-color:var(--red)}
+.days{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:18px}
+.days button{padding:4px;border:0;background:#ffffff24;color:#fff}.days .done{background:#fff;color:#a3122a}.days .on{outline:3px solid #fff;outline-offset:2px}.days .late:not(.done){background:#0003}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}nav [aria-current=true]{background:var(--ink);color:var(--bg)}
+.meta{color:var(--soft);margin:8px 0 20px}.two{columns:2;column-gap:36px}.two li{break-inside:avoid}
+.tip,.pass{background:var(--pale);padding:14px 18px;border-radius:6px;max-width:72ch}.pass{font-family:"Source Serif 4",Georgia,serif;padding:20px 22px}.pass p:last-child{margin:0}
+.bad{color:var(--no)}.bad::before{content:"Wrong: ";font-weight:700}.good{color:var(--ok)}.good::before{content:"Right: ";font-weight:700}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px 28px}.words b{font:600 20px "Source Serif 4",Georgia,serif}.words i{color:var(--soft)}.words div{border-top:1px solid var(--line);padding-top:10px;line-height:1.4}
+.q{border-top:1px solid var(--line);padding:18px 0}.q>p{margin-bottom:10px}.q small{color:var(--soft);font-size:14px;display:block}
+.o{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.o button{text-align:left;font-weight:400}.o .pick{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.o .r{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);color:var(--ok);font-weight:700}.o .x{border-color:var(--no);color:var(--no);text-decoration:line-through}
+.ex{margin:10px 0 0}.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0}.clock{position:sticky;top:0;background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:0 0 6px 6px;font-weight:700;z-index:2;font-variant-numeric:tabular-nums}
+.score{font:700 28px "Source Serif 4",Georgia,serif}table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+footer{background:var(--pale);font-size:15px}
+@media(max-width:640px){.days{grid-template-columns:repeat(6,1fr)}.o{grid-template-columns:1fr}.two{columns:1}}
+</style></head><body>
+<header><div class="w"><h1>C-CAT English plan</h1><p id="count"></p><div class="days" id="days"></div>
+<div class="bar" id="now"></div></div></header>
+<main><div class="w"><nav id="nav"></nav><div id="view"></div></div></main>
+<footer><div class="w"><p><b>Sources.</b> Exam facts: <a href="https://www.cdac.in/index.aspx?id=edu_acts_PGDiplomaAdmission">C-DAC admission page</a>, read on 16 December 2026. C-DAC names “English” as a topic and recommends a high school grammar book such as Wren and Martin. It does not publish a list of English sub-topics, so the topics here come from past papers. All practice questions are original.</p><p>Progress is saved only in this browser.</p></div></footer>
+<script src="data.js"></script><script src="more.js"></script><script src="sync.js"></script>
+<script>{
+const $=i=>document.getElementById(i),K="ccat-eng-1";let S={day:0,view:"lesson",done:{},a:{},miss:{},test:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const N=23;S.start="2026-12-17";if(!(S.day<N))S.day=0;
+const PLUS={7:24,10:25,12:27,14:26,15:28,16:23},ON=k=>{for(const a in PLUS)if(PLUS[a]===k)return+a;return k===29?8:k};
+const MINS=[60,60,60,60,60,60,70,85,70,95,85,95,85,90,85,85,85,95,95,90,70,100,60];
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const W=DAYS.flatMap((d,i)=>d.w.trim().split("\n").map(x=>{const[w,m,s,a,e]=x.split("~");return{w,m,s,a,e,d:i,on:ON(i)}}));
+const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shuf=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const hash=s=>[...s].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619),2166136261);
+const date=n=>{const[y,m,d]=S.start.split("-").map(Number);return new Date(y,m-1,d+n)},EX=new Date(2027,0,9);
+const fmt=d=>d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});
+function wordQ(x,r,id,want){const k=want||["s","a","m"][Math.floor(r()*3)],near=new Set([x.w,x.s,x.a]);
+ const pool=shuf(W.filter(y=>y.d!==x.d&&![y.w,y.s,y.a].some(z=>near.has(z))),r).slice(0,3),f=k;
+ const o=k==="a"?[x.a,x.s,pool[0].a,pool[1].a]:[x[f],pool[0][f],pool[1][f],pool[2][f]];
+ return{id,ty:{s:"Synonym",a:"Antonym",m:"Meaning"}[k],q:x.w.toUpperCase(),o:shuf(o,r),c:o[0],ex:`<b>${x.w}</b>: ${x.m}. Synonym: ${x.s}. Antonym: ${x.a}.`}}
+function norm(q,id){if(q[0]==="Error"){const p=q[1].split(" / "),L="ABC";return{id,ty:"Spot the part with an error",q:p.map((t,i)=>`(${L[i]}) ${t}`).join(" / "),o:["A","B","C","No error"],c:["A","B","C","No error"][q[2]],ex:q[3]}}
+ const ty={RC:"Reading",Fill:"Fill in the blank",Vocab:"Vocabulary",Grammar:"Grammar",Correction:"Sentence correction",Order:"Put in order",Cloze:"Cloze"}[q[0]]||q[0];return{id,ty,q:q[1],o:shuf(q[2],rnd(hash(id))),c:q[2][0],ex:q[3]}}
+const dayQ=i=>{const d=DAYS[i],h=d.q.map((q,j)=>norm(q,`d${i+1}q${j}`));if(!d.bank)return h;const r=rnd(i*97+5),b=shuf(W.filter(x=>x.d<=i),r).slice(0,d.bank).map((x,j)=>wordQ(x,r,`d${i+1}w${j}`));return[...b,...h]};
+const OLD=k=>({id:k,day:k===29?22:k+1,p:PASS[DAYS[k].p],Q:()=>dayQ(k)});
+const MK=[...MOCKS.map((m,z)=>({...m,Q(){const r=rnd(z*211+9),b=shuf(W.filter(x=>x.on<m.day),r).slice(0,m.bank).map((x,j)=>wordQ(x,r,m.id+"w"+j,j<5?"s":"a"));return[...b,...m.q.map((q,j)=>norm(q,m.id+"q"+j))]}})),OLD(20),OLD(21),OLD(29)];
+const FULL=new Set([20,21,29]);
+const mixQ=i=>{const r=rnd(i*131+77),w=shuf(W.filter(x=>i?x.on<i:x.on===0),r).slice(0,3).map((x,j)=>wordQ(x,r,`x${i+1}w${j}`,"sam"[j]));return[...MIX[i].q.map((q,j)=>norm(q,`x${i+1}q${j}`)),...w]};
+const TQ=k=>{const m=MK.find(m=>String(m.id)===String(k));return m?m.Q():dayQ(+k)},TM=k=>MK.some(m=>String(m.id)===String(k))?20:15;
+const ALL={};DAYS.forEach((d,i)=>{if(!FULL.has(i))dayQ(i).forEach(q=>ALL[q.id]={...q,tag:"Day "+(ON(i)+1),p:PASS[d.p]})});
+for(let i=0;i<N;i++)mixQ(i).forEach(q=>ALL[q.id]={...q,tag:`Day ${i+1} mix`,p:MIX[i].p});
+MK.forEach((m,z)=>m.Q().forEach(q=>ALL[q.id]={...q,tag:"Mock "+(z+1),p:m.p}));
+const qh=(q,n,ans,show)=>`<div class="q" data-q="${q.id}"><small>${n?n+". ":""}${q.ty}</small><p>${q.q}</p><div class="o">${q.o.map((o,j)=>`<button data-o="${j}" ${show?"disabled":""} class="${show?(o===q.c?"r":ans===j?"x":""):ans===j?"pick":""}">${o}</button>`).join("")}</div>${show?`<p class="ex"><b>${ans==null?"Left blank. ":q.o[ans]===q.c?"Correct. ":"Not this one. "}</b>${q.ex}</p>`:""}</div>`;
+const pass=p=>p?`<h3>Passage</h3><div class="pass">${p.split("\n\n").map(x=>`<p>${x}</p>`).join("")}</div>`:"";
+let tick=0,drill=null,scope="upto";
+function head(){const left=Math.round((EX-new Date().setHours(0,0,0,0))/864e5),dn=Object.keys(S.done).filter(k=>+k<N).length;
+ $("count").innerHTML=(left>0?`<b>${left} days</b> to the exam on 9 and 10 January 2027. `:"")+`${dn} of 23 days finished. Every topic is covered by 8 January, and every day mixes all of them.`;
+ $("days").innerHTML=DAYS.slice(0,N).map((d,i)=>`<button data-d="${i}" aria-label="Day ${i+1}, ${d.t}${S.done[i]?", finished":""}" class="${S.done[i]?"done":""} ${i===S.day?"on":""}">${i+1}</button>`).join("");
+ const td=Math.round((new Date().setHours(0,0,0,0)-date(0))/864e5);$("now").innerHTML=td>=0&&td<N?`<button data-d="${td}">Go to today, day ${td+1}</button>`:"";const m=Object.keys(S.miss).length;
+ $("nav").innerHTML=[["lesson","Day "+(S.day+1)],["mocks","Mocks"],["drill","Word drill"],["miss",`Mistakes (${m})`],["papers","Past papers"]].map(([k,t])=>`<button data-v="${k}" aria-current="${S.view===k}">${t}</button>`).join("")}
+function testH(i){const pg=(MK.find(m=>m.id===i)||{}).p,T=S.test[i],Q=TQ(i);if(!T)return`<div class="bar"><button class="main" data-t="go" data-k="${i}">Start the ${TM(i)}-minute test</button></div>`;
+ const show=T.end;let h="";if(show){const r=Q.filter(q=>q.o[T.a[q.id]]===q.c).length,at=Object.keys(T.a).length;h=`<p class="score">${r*3-(at-r)} out of ${Q.length*3}</p><p>${r} right, ${at-r} wrong, ${Q.length-at} blank.</p><div class="bar"><button data-t="again" data-k="${i}">Take it again</button></div>`}
+ else h=`<div class="clock" id="clock" data-k="${i}"></div>`;
+ return h+pass(pg)+`<div data-k="${i}">`+Q.map((q,j)=>qh(q,j+1,T.a[q.id],show)).join("")+"</div>"+(show?"":`<div class="bar"><button class="main" data-t="end" data-k="${i}">Finish and see score</button></div>`)}
+const prac=i=>pass(PASS[DAYS[i].p])+dayQ(i).map((q,j)=>qh(q,j+1,S.a[q.id],S.a[q.id]!=null)).join("");
+function mocksH(){if(S.mock!=null){const z=MK.findIndex(m=>String(m.id)===String(S.mock));return`<div class="bar"><button data-m="">All mocks</button></div><h2>Mock ${z+1}</h2><p class="meta">20 questions, 20 minutes. +3 right, −1 wrong, 0 blank.</p>`+testH(MK[z].id)}
+ return`<h2>Seven full mocks</h2><p class="meta">Each has 20 questions, 20 minutes and a reading passage, like the English part of Section A. Review each one for as long as you spent on it.</p><table><tbody>${MK.map((m,z)=>{const T=S.test[m.id];let s="Not taken";if(T)if(T.end){const Q=m.Q(),r=Q.filter(q=>q.o[T.a[q.id]]===q.c).length;s=`${r*3-(Object.keys(T.a).length-r)} out of 60`}else s="In progress";return`<tr><td><button data-m="${m.id}">Mock ${z+1}</button></td><td>Day ${m.day}, ${fmt(date(m.day-1))}<br>${{"2017":"2017 style: more vocabulary and correction","2019":"2019 style: more grammar and usage"}[m.style]||"Mixed style"}</td><td>${s}</td></tr>`}).join("")}</tbody></table>`}
+function lesson(){const i=S.day,d=DAYS[i],dt=date(i),e=DAYS[PLUS[i]],mk=MK.map((m,z)=>[m,z]).filter(([m])=>m.day===i+1),ws=W.filter(x=>x.on===i);
+ return`<h2>${d.t}</h2><p class="meta">Day ${i+1}, ${fmt(dt)}. ${d.f}${e?" and "+e.t.toLowerCase():""}. About ${MINS[i]} minutes. Short of time? Do the words and the daily mix, and come back to the rest.</p>${d.l}${e?`<h3>Also today: ${e.t.toLowerCase()}</h3>${e.l}`:""}
+ <h3>${ws.length} words: ${d.th.toLowerCase()}${ws.length>8?" and "+DAYS[i===8?29:PLUS[i]].th.toLowerCase():""}</h3><div class="words">${ws.map(x=>`<div><b>${x.w}</b><br>${x.m}<br>Same: ${x.s}. Opposite: ${x.a}.<br><i>${x.e}</i></div>`).join("")}</div>
+ <h3>Daily mix: a little of everything</h3><p>Ten questions: a short passage, grammar, errors, idioms, and words ${i?"from earlier days":"from today"}.</p><div class="pass"><p>${MIX[i].p}</p></div>${mixQ(i).map((q,j)=>qh(q,j+1,S.a[q.id],S.a[q.id]!=null)).join("")}
+ ${FULL.has(i)?"":d.test?`<h3>Timed test</h3>`+testH(i):`<h3>Practice: ${d.t.toLowerCase()}</h3>`+prac(i)}${e?`<h3>Practice: ${e.t.toLowerCase()}</h3>`+prac(PLUS[i]):""}
+ <div class="bar"><button data-t="redo">Clear my answers for this day</button></div>
+ ${mk.length?`<h3>Full mock${mk.length>1?"s":""} today</h3><div class="bar">${mk.map(([m,z])=>`<button class="main" data-m="${m.id}">Open mock ${z+1}</button>`).join("")}</div>`:""}
+ <h3>Use your English</h3><p>${d.u}</p><div class="bar"><button class="main" data-t="done">${S.done[i]?"Mark as not finished":"Mark day "+(i+1)+" finished"}</button>${i<N-1?`<button data-d="${i+1}">Next day</button>`:""}</div>`}
+function newDrill(){const r=rnd(Date.now()|0),P=W.filter(x=>scope==="all"||(scope==="day"?x.on===S.day:x.on<=S.day));drill={q:shuf(P,r).slice(0,10).map((x,j)=>wordQ(x,r,"w"+j)),a:{}}}
+function drillH(){if(!drill)newDrill();const n=Object.keys(drill.a).length,r=drill.q.filter(q=>q.o[drill.a[q.id]]===q.c).length;
+ return`<h2>Word drill</h2><p class="meta">Up to ten questions picked at random from ${W.length} words. Every round is different.</p><div class="bar"><label for="scope">Words from</label><select id="scope">${[["day","this day only"],["upto","day 1 to day "+(S.day+1)],["all","all 23 days"]].map(([v,t])=>`<option value="${v}" ${v===scope?"selected":""}>${t}</option>`).join("")}</select><button class="main" data-t="drill">New round</button></div>${drill.q.map((q,j)=>qh(q,j+1,drill.a[q.id],drill.a[q.id]!=null)).join("")}${n===drill.q.length?`<p class="score">${r} out of ${n}</p><button class="main" data-t="drill">New round</button>`:""}`}
+let mA={};
+function missH(){const M=Object.keys(S.miss).filter(k=>ALL[k]);return`<h2>Mistakes</h2><p class="meta">Every practice or test question you get wrong lands here. Answer it correctly to clear it.</p>${M.length?M.map(k=>{const q=ALL[k],p=q.ty==="Reading"?pass(q.p):"";return(p?`<details><summary>Passage for the next question</summary>${p}</details>`:"")+qh({...q,ty:`${q.tag}. ${q.ty}`},0,mA[k],mA[k]!=null)}).join(""):"<p>Nothing here yet.</p>"}`}
+const G="https://github.com/tejasgolhar2/CDAC-CCAT-Reference-Material/blob/HEAD/PYQ/";
+const PP=[["10 December 2017, Section A",G+"2017/3%20Section%20A%20-%2010%20Dec%202017-11.pdf","English is questions 1 to 20: five synonyms, five antonyms, three corrections, three completions, one passage with four questions. The options of question 17 are missing from the scan.",
+["1 A","2 C","3 D","4 A","5 C","6 B","7 C","8 D","9 A","10 C","11 B","12 D: the person starting the diet must follow the comma","13 C: twice as many… as","14 B","15 A","16 C","18 C","19 C","20 D"]],
+["23 June 2019, Section A",G+"2019/Section%20A-23-june%20-2019.pdf","English is questions 1 to 20: one passage with five questions, then fifteen on agreement, idiom, tense, spelling, word formation, voice, adverbs and articles. Answers are given as words, since the letters on screen are out of order.",
+["1 imbalance between living beings and environment","2 serious hazards to life","3 water pollution","4 widespread and long-lasting","5 on the earth's surface for a very long time","6 is","7 once in a blue moon","8 fast","9 learnt (learned is also correct English, so this one is doubtful)","10 right","11 up is the likely key, though in also makes sense","12 risky","13 surely","14 interjection","15 seldom","16 transitive","17 portmanteau","18 adverbs","19 has been","20 a"]],
+["17 December 2017, Section A",G+"2017/6%20Section%20A%20-%2017%20Dec%202017.pdf","This scan is incomplete. English starts at question 14: three completions and one passage with four questions. Use it as a short hard test.",
+["14 C","15 D","16 C","17 B","18 D","19 D","20 C: the subject is how criticism is changing"]]];
+const papersH=()=>`<h2>Past papers</h2><p class="meta">These are candidates' screen captures shared on GitHub. I found no past papers on C-DAC's admission page or online booklets. The papers have no official key, so the answers below are my own worked answers.</p>
+<p class="tip">Both complete papers have 20 English questions out of 50, worth 60 of 150 marks. But the mix changed completely between 2017 and 2019, so prepare the skills rather than one pattern.</p>
+${PP.map(([t,u,n,a])=>`<h3>${t}</h3><p>${n}</p><p><a href="${u}">Open the paper on GitHub</a></p><details><summary>Show worked answers</summary><ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul></details>`).join("")}
+<h3>The exam, from C-DAC</h3><table><tbody>${[["Exam dates","9 and 10 January 2027"],["Apply and pay by","29 December 2026"],["Admit card","5 to 9 January 2027"],["Section A","50 questions, 60 minutes: English, quantitative aptitude, reasoning, computer fundamentals and concepts of programming"],["Marking","+3 right, −1 wrong, 0 blank"],["Embedded Systems Design (PGCP-ESD)","Category III: Sections A, B and C are all required"],["Why Section A matters","The lowest 10% in Section A get no rank, and Section A breaks ties"]].map(([a,b])=>`<tr><th>${a}</th><td>${b}</td></tr>`).join("")}</tbody></table>`;
+function draw(top){head();$("view").innerHTML={lesson,mocks:mocksH,drill:drillH,miss:missH,papers:papersH}[S.view]();clock();save();if(top)$("nav").scrollIntoView()}
+function finish(i){const T=S.test[i];T.end=1;TQ(i).forEach(q=>{if(T.a[q.id]!=null&&q.o[T.a[q.id]]!==q.c)S.miss[q.id]=1});draw(1)}
+function clock(){clearInterval(tick);const c=$("clock");if(!c)return;const k=c.dataset.k,T=S.test[k],end=T.at+TM(k)*6e4;const f=()=>{const s=Math.ceil((end-Date.now())/1e3);if(s<=0)return finish(k);c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} left. ${Object.keys(T.a).length} answered.`};tick=setInterval(f,1000);f()}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const D=b.dataset;
+ if(D.d){S.day=+D.d;S.view="lesson";return draw(+D.d&&b.closest("main"))}
+ if(D.m!=null){S.view="mocks";S.mock=D.m||null;return draw(1)}
+ if(D.v){S.view=D.v;S.mock=null;mA={};return draw()}
+ if(D.t){const i=S.day,k=D.k;({go(){S.test[k]={at:Date.now(),a:{}};draw()},end(){finish(k)},again(){delete S.test[k];draw()},redo(){[...mixQ(i),...dayQ(i),...(PLUS[i]?dayQ(PLUS[i]):[])].forEach(q=>delete S.a[q.id]);draw()},done(){S.done[i]?delete S.done[i]:S.done[i]=1;draw()},drill(){newDrill();draw(1)}})[D.t]();return}
+ if(D.o){const el=b.closest(".q"),id=el.dataset.q,o=+D.o,n=el.querySelector("small").textContent.match(/^\d+(?=\. )/);let q;
+  const tk=b.closest("[data-k]");if(tk){const T=S.test[tk.dataset.k];if(T.a[id]===o)delete T.a[id];else T.a[id]=o;el.querySelectorAll("button").forEach((x,j)=>x.className=T.a[id]===j?"pick":"");save();return}
+  if(S.view==="drill"){q=drill.q.find(x=>x.id===id);drill.a[id]=o;if(Object.keys(drill.a).length===drill.q.length)return draw()}
+  else if(S.view==="miss"){q={...ALL[id],ty:el.querySelector("small").textContent};mA[id]=o;if(q.o[o]===q.c)delete S.miss[id]}
+  else{q=ALL[id];S.a[id]=o;if(q.o[o]!==q.c)S.miss[id]=1}
+  el.outerHTML=qh(q,S.view==="miss"?0:n&&n[0],o,true);head();save()}});
+document.addEventListener("change",e=>{if(e.target.id==="scope"){scope=e.target.value;newDrill();draw()}});
+draw();
+}</script></body></html>
